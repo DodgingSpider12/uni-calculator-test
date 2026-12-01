@@ -22,7 +22,7 @@ enabling local hook:
 	fi
 
 	echo "pre-commit checks successful."
-	exit 1
+	exit 0
 
 3. save this file. Commits should no be verified before they are committed using the check.sh script.
 
