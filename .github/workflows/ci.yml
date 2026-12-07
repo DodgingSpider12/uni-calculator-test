@@ -3,7 +3,7 @@ name: Calculator CI
 on:
   push:
     branches: main
-  pull_request: 
+  pull_request:
 
 permissions:
   contents: read
@@ -22,3 +22,5 @@ jobs:
         run: python -m pip install -r requirements-dev.txt
       - name: Run the tests
         run: python -m pytest -v
+      - name: run smoke check
+        run: python batch_calculator mixed.csv mixed_output.sv
