@@ -23,4 +23,4 @@ jobs:
       - name: Run the tests
         run: python -m pytest -v
       - name: run smoke check
-        run: python batch_calculator mixed.csv mixed_output.sv
+        run: python batch_calculator.py mixed.csv mixed_output.csv
